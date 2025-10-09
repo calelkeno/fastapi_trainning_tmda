@@ -14,6 +14,8 @@ class User(BaseModel):
     name: str
     email: str
 
+# tambah commment
+
 @app.post("/users", tags=["User Management"])
 async def create_user(user: User):
     # Create a new user
